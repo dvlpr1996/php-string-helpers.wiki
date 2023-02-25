@@ -1,7 +1,7 @@
 **Welcome to the php-string-helpers wiki!**
 <br>
 
-# Introduction
+## Introduction
 
 helpful set of PHP string helper functions & utilities class
 All function helpers will be enabled by default (if those functions haven't already been defined). also you can use them as utilities class.
