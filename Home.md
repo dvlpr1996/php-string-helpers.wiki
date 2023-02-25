@@ -1,8 +1,9 @@
-<p align="center">Welcome to the php-string-helpers wiki!</p>
+**Welcome to the php-string-helpers wiki!**
 <br>
 
-# helpful set of PHP string helper functions & utilities class
+# Introduction
 
+helpful set of PHP string helper functions & utilities class
 All function helpers will be enabled by default (if those functions haven't already been defined). also you can use them as utilities class.
 
 ## Installation
