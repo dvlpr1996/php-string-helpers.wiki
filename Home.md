@@ -101,7 +101,7 @@ StrUtility::alternate(?string $string, string $alternate = null): string
 - translation methods, for using this method you should create a wrapper function 
 for example 
 
-```
+```php
 function <your_wrapper_function_name>(string $key, string $replace = '', string $dirName = 'en')
 {
     $BASE_PATH = // base (root) path of your project
@@ -111,7 +111,7 @@ function <your_wrapper_function_name>(string $key, string $replace = '', string 
 ```
 
 < your_wrapper_function_name>('app.title') reference to lang/en/app.php and title array key in app.php
-file app.php must only return associative array.
+file app.php must only return associative array. this translation methods only work for one level.
 
 ```php
 StrUtility::translate(string $key, string $replace = '', string $dirName = 'en'): string
