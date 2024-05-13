@@ -12,7 +12,7 @@ All function helpers will be enabled by default (if those functions haven't alre
 
 ## usage
 
-* PhpStringHelpers\Facade\StrUtility usage as static methods
+* dvlpr1996\PhpStringHelpers\Facade\StrUtility usage as static methods
 
 * StrUtility usage as helper functions
 
@@ -360,4 +360,40 @@ StrUtility::after(string $string, string $search): string
 
 ```php
 StrUtility::before(string $string, string $search): string
+```
+
+```php
+StrUtility::hasSpace(string $string): bool
+```
+
+```php
+StrUtility::isEmail(string $email): bool
+```
+
+```php
+StrUtility::detectCase(string $word): string
+```
+
+```php
+StrUtility::isLowerCase(string $word): bool
+```
+
+```php
+StrUtility::isUpperCase(string $word): bool
+```
+
+```php
+StrUtility::isTitleCase(string $word): bool
+```
+
+```php
+StrUtility::isSnakeCase(string $word): bool
+```
+
+```php
+StrUtility::validateUserName(string $userName, int $min = 3, int $max = 20): bool
+```
+
+```php
+StrUtility::humanFileSize(int $size, string $type = 'KB'): string
 ```
